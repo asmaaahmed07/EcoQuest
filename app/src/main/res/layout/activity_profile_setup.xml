@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profile setup (first launch only). ScrollView so the keyboard never hides the form. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:fillViewport="true"
+    tools:context=".ProfileSetupActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- Logo, name and tagline -->
+        <ImageView
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_logo_circle"
+            android:contentDescription="@string/app_name"
+            android:padding="22dp"
+            android:src="@drawable/ic_leaf" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="@string/app_name"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/title_size"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp"
+            android:text="@string/tagline"
+            android:textColor="@color/text_grey"
+            android:textSize="@dimen/body_size" />
+
+        <!-- Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/label_name"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/label_size"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/nameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_outline_grey"
+            android:hint="@string/hint_name"
+            android:inputType="textPersonName|textCapWords"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/body_size" />
+
+        <!-- Travel mode: 2 x 2 grid of buttons -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/label_travel"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/label_size"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/carButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/option_height"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_outline_grey"
+                android:backgroundTint="@null"
+                android:text="@string/mode_car"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="@dimen/body_size" />
+
+            <Button
+                android:id="@+id/busButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/option_height"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_outline_grey"
+                android:backgroundTint="@null"
+                android:text="@string/mode_bus"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="@dimen/body_size" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/trainButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/option_height"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_outline_grey"
+                android:backgroundTint="@null"
+                android:text="@string/mode_train"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="@dimen/body_size" />
+
+            <Button
+                android:id="@+id/bikeButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/option_height"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_outline_grey"
+                android:backgroundTint="@null"
+                android:text="@string/mode_bike"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="@dimen/body_size" />
+        </LinearLayout>
+
+        <!-- Weekly goal -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/label_goal"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/label_size"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/goalEditText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_outline_grey"
+            android:hint="@string/hint_goal"
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/body_size" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/goal_helper"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp" />
+
+        <!-- Empty space pushes the Start button to the bottom -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="32dp" />
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:background="@drawable/bg_button_primary"
+            android:backgroundTint="@null"
+            android:text="@string/button_start"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

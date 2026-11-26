@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Main EcoQuest colours (same names as before, so the Java code still works) -->
+    <color name="eco_green">#2F6B3F</color>
+    <color name="eco_green_dark">#1F4D2C</color>
+    <color name="eco_green_light">#E6F0E3</color>
+    <color name="text_dark">#1E2320</color>
+    <color name="text_grey">#6B6F69</color>
+    <color name="border_grey">#E3E1D9</color>
+    <color name="card_bg">#EFEDE6</color>
+
+    <!-- Screen background: warm off-white instead of plain white -->
+    <color name="screen_bg">#F7F6F1</color>
+
+    <!-- Weekly goal card (dark green) -->
+    <color name="goal_text_light">#CFE3C4</color>
+    <color name="goal_track">#3E7A4E</color>
+    <color name="goal_progress">#B7D98B</color>
+
+    <!-- Home tiles: one soft colour per feature, text in a darker shade of the same colour -->
+    <color name="tile_green">#E4EFDF</color>
+    <color name="tile_green_text">#2F6B3F</color>
+    <color name="tile_amber">#F6EBD7</color>
+    <color name="tile_amber_text">#7A5214</color>
+    <color name="tile_teal">#DDEEEB</color>
+    <color name="tile_teal_text">#1F5F57</color>
+    <color name="tile_blue">#E2EAF3</color>
+    <color name="tile_blue_text">#2D4F73</color>
+</resources>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- AppCompat theme (as in Lab 7) so our custom button shapes are not overridden.
+         NoActionBar because the wireframes have no top bar. -->
+    <style name="Base.Theme.EcoQuest" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/eco_green</item>
+        <item name="colorPrimaryDark">@color/eco_green</item>
+        <item name="colorAccent">@color/eco_green</item>
+        <!-- Status bar matches the screen background, with dark icons -->
+        <item name="android:statusBarColor">@color/screen_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/screen_bg</item>
+    </style>
+
+    <style name="Theme.EcoQuest" parent="Base.Theme.EcoQuest" />
+</resources>

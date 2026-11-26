@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark green gradient card for the weekly goal (gradient as in Lab 7) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="45"
+        android:startColor="@color/eco_green_dark"
+        android:endColor="@color/eco_green" />
+    <corners android:radius="20dp" />
+</shape>

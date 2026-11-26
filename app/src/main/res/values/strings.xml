@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">EcoQuest</string>
+    <string name="tagline">Small choices, real impact</string>
+    <string name="back">Back</string>
+
+    <!-- Profile setup -->
+    <string name="label_name">Your name</string>
+    <string name="hint_name">e.g. Sara</string>
+    <string name="label_travel">How do you usually travel?</string>
+    <string name="mode_car">Car</string>
+    <string name="mode_bus">Bus</string>
+    <string name="mode_train">Train</string>
+    <string name="mode_bike">Bike / Walk</string>
+    <string name="label_goal">Weekly CO₂ saving goal (kg)</string>
+    <string name="hint_goal">e.g. 5</string>
+    <string name="goal_helper">You can change this later in My progress.</string>
+    <string name="button_start">Start my EcoQuest</string>
+
+    <!-- Home dashboard -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="tip_title">Tip of the day</string>
+    <string name="button_new_tip">New tip</string>
+    <string name="weekly_goal">Weekly goal</string>
+    <string name="tile_calculator">Carbon calculator</string>
+    <string name="tile_puzzles">Puzzle rewards</string>
+    <string name="tile_recycling">Recycling finder</string>
+    <string name="tile_sounds">Nature sounds</string>
+    <string name="button_progress">My progress</string>
+    <string name="explore">Explore</string>
+    <string name="tile_calculator_sub">Log a trip and see its CO₂</string>
+    <string name="tile_puzzles_sub">Unlock endangered animals</string>
+    <string name="tile_recycling_sub">Nearest drop-off point</string>
+    <string name="tile_sounds_sub">Rain, forest and ocean</string>
+
+    <!-- Carbon calculator -->
+    <string name="label_distance">Distance travelled (km)</string>
+    <string name="hint_distance">e.g. 12</string>
+    <string name="label_mode">Travel mode</string>
+    <string name="mode_bike_short">Bike /\nWalk</string>
+    <string name="button_calculate">Calculate</string>
+    <string name="result_title">Your result</string>
+    <string name="co2_source">CO₂ factors: UK Government GHG conversion factors 2025 (DESNZ)</string>
+
+    <!-- My progress -->
+    <string name="stat_points">eco points</string>
+    <string name="stat_co2">kg CO₂ saved</string>
+    <string name="stat_puzzles">puzzles</string>
+    <string name="recent_trips">Recent trips</string>
+    <string name="no_trips">No trips yet. Use the Carbon calculator to log your first trip!</string>
+    <string name="button_edit_profile">Edit profile and goal</string>
+
+    <!-- Puzzles -->
+    <string name="puzzle_hint">Tap a piece next to the gap to slide it.</string>
+    <string name="button_shuffle">Shuffle</string>
+    <string name="button_show_picture">Show picture</string>
+    <string name="button_hide_picture">Hide picture</string>
+    <string name="full_picture">Full puzzle picture</string>
+
+    <!-- Recycling finder -->
+    <string name="map_placeholder">Tap Find nearest to see how far each centre is. Tap a centre for directions.</string>
+    <string name="your_location">Your location</string>
+    <string name="location_unknown">Lat – · Long –</string>
+    <string name="button_find_nearest">Find nearest</string>
+    <string name="nearest_title">Nearest</string>
+    <string name="button_directions">Get directions</string>
+
+    <!-- Recycling centres (Renfrewshire Council website) -->
+    <string name="all_centres">All recycling centres</string>
+    <string name="takes_everywhere">Takes: electricals, batteries, vapes, engine oil</string>
+    <string name="distance_unknown">– km</string>
+    <string name="site_name_0">Paisley Recycling Centre</string>
+    <string name="site_address_0">Underwood Road, PA3 1TL</string>
+    <string name="site_note_0">Reuse hub for working small electricals. Also takes asbestos.</string>
+    <string name="site_name_1">Linwood Recycling Centre</string>
+    <string name="site_address_1">Middleton Road, PA3 3DP</string>
+    <string name="site_note_1">Only centre for sofas and chairs. Vans allowed with a permit.</string>
+    <string name="site_name_2">Johnstone Recycling Centre</string>
+    <string name="site_address_2">Miller Street, PA5 8HP</string>
+    <string name="site_note_2">No rubble at this centre.</string>
+    <string name="site_name_3">Renfrew Recycling Centre</string>
+    <string name="site_address_3">Haining Road, PA4 0AJ</string>
+    <string name="site_note_3">No rubble at this centre.</string>
+    <string name="site_name_4">Erskine Recycling Centre</string>
+    <string name="site_address_4">Barrhill Road, PA8 6BU</string>
+    <string name="site_note_4">Standard household recycling.</string>
+
+    <!-- Nature sounds -->
+    <string name="now_playing">Now playing</string>
+    <string name="choose_sound">Choose a sound</string>
+    <string name="loop_sound">Loop sound</string>
+
+    <!-- Eco tips (Lab 2: keep text in resources, Lab 3: pick one at random) -->
+    <string-array name="eco_tips">
+        <item>Unplug chargers when you are not using them.</item>
+        <item>Carry a reusable water bottle instead of buying plastic ones.</item>
+        <item>Take the bus or train for longer trips instead of driving alone.</item>
+        <item>Walk or cycle for short journeys.</item>
+        <item>Switch off lights when you leave a room.</item>
+        <item>Take shorter showers to save water and energy.</item>
+        <item>Wash clothes at 30°C to use less energy.</item>
+        <item>Rinse and recycle plastic bottles, cans and glass.</item>
+        <item>Bring a reusable bag when you go shopping.</item>
+        <item>Plan your meals ahead to cut down on food waste.</item>
+        <item>Try one meat-free day each week.</item>
+        <item>Turn your heating down by one degree.</item>
+        <item>Repair clothes and gadgets before replacing them.</item>
+        <item>Buy second-hand when you can.</item>
+        <item>Turn off the tap while brushing your teeth.</item>
+        <item>Air-dry your clothes instead of using a tumble dryer.</item>
+        <item>Use a reusable coffee cup.</item>
+        <item>Share car journeys with friends when you have to drive.</item>
+    </string-array>
+
+    <!-- Endangered animals: same order everywhere (index 0 to 5) -->
+    <string-array name="animal_names">
+        <item>Polar bear</item>
+        <item>Sea turtle</item>
+        <item>Orangutan</item>
+        <item>Tiger</item>
+        <item>Snow leopard</item>
+        <item>Red panda</item>
+    </string-array>
+
+    <!-- Points needed to unlock each animal (every 50 points) -->
+    <integer-array name="animal_unlock_points">
+        <item>0</item>
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>250</item>
+    </integer-array>
+
+    <string-array name="animal_facts">
+        <item>Polar bears hunt seals from Arctic sea ice. As the climate warms, the ice melts earlier each year, giving them less time to hunt.</item>
+        <item>Sea turtles are threatened by plastic pollution, getting caught in fishing nets, and the loss of the beaches where they lay their eggs.</item>
+        <item>Orangutans live only in the rainforests of Borneo and Sumatra. Forests cleared for farming and palm oil are their biggest threat.</item>
+        <item>Wild tigers are endangered by poaching and by losing their forest homes to roads, farms and towns.</item>
+        <item>Snow leopards live high in the mountains of Central Asia. They face poaching, conflict with herders and a warming climate.</item>
+        <item>Red pandas live in Himalayan forests. Logging and farming are breaking up the bamboo forests they depend on.</item>
+    </string-array>
+    <!-- Live air & network (FR10: 4G/5G) -->
+    <string name="tile_network">Live air &amp; network</string>
+    <string name="tile_network_sub">Air quality over Wi-Fi, 4G or 5G</string>
+    <string name="network_title">YOUR CONNECTION</string>
+    <string name="checking">Checking…</string>
+    <string name="air_title">Live air quality</string>
+    <string name="button_refresh_air">Refresh now</string>
+    <string name="latency_title">NETWORK LATENCY TEST</string>
+    <string name="latency_hint">Sends 5 small requests and times each round trip.</string>
+    <string name="button_latency">Run latency test</string>
+</resources>
